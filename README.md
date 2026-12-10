@@ -33,4 +33,4 @@ The objective of this task is to analyze sales data, create visualizations using
 Successfully created data visualizations in Python and an interactive Power BI dashboard for business insights.
 
 ## Author 
-Subha Harini T S
+Kaviya M
